@@ -161,7 +161,7 @@ export default function NavbarScroll({
         .logo-icon {
             width: 40px;
             height: 40px;
-            background: linear-gradient(135deg, #ff6b6b, #4ecdc4);
+            background: linear-gradient(135deg, #3b82f6, #4ecdc4);
             border-radius: 50%;
             display: flex;
             align-items: center;
@@ -334,7 +334,7 @@ export default function NavbarScroll({
 
         /* ==================== CTA BUTTON ==================== */
         .cta-button {
-            background: linear-gradient(135deg, #ff6b6b, #ee5a52);
+            background: linear-gradient(135deg, #3b82f6, #6366f1);
             color: white;
             text-decoration: none;
             padding: 10px 22px;
@@ -342,7 +342,7 @@ export default function NavbarScroll({
             font-weight: 700;
             font-size: 0.95rem;
             letter-spacing: 0.01em;
-            box-shadow: 0 8px 20px rgba(255, 107, 107, 0.35), 0 2px 4px rgba(0,0,0,0.2);
+            box-shadow: 0 8px 20px rgba(59, 130, 246, 0.35), 0 2px 4px rgba(0,0,0,0.2);
             transition: all 0.3s ease;
             white-space: nowrap;
             margin-left: 10px;
@@ -354,7 +354,7 @@ export default function NavbarScroll({
 
         .cta-button:hover {
             transform: translateY(-2px);
-            box-shadow: 0 12px 24px rgba(255, 107, 107, 0.5), 0 4px 8px rgba(0,0,0,0.3);
+            box-shadow: 0 12px 24px rgba(59, 130, 246, 0.5), 0 4px 8px rgba(0,0,0,0.3);
         }
 
         /* ==================== MOBILE RESPONSIVE ==================== */
@@ -512,7 +512,7 @@ export default function NavbarScroll({
         .mobile-cta-button {
             display: block;
             width: 100%;
-            background: linear-gradient(135deg, #ff6b6b, #ee5a52);
+            background: linear-gradient(135deg, #3b82f6, #6366f1);
             color: white;
             text-decoration: none;
             padding: 20px;
@@ -520,7 +520,7 @@ export default function NavbarScroll({
             font-weight: 700;
             font-size: 1.1rem;
             text-align: center;
-            box-shadow: 0 10px 30px rgba(255, 107, 107, 0.3);
+            box-shadow: 0 10px 30px rgba(59, 130, 246, 0.3);
             transition: all 0.3s ease;
             cursor: pointer;
             box-sizing: border-box;
@@ -528,7 +528,7 @@ export default function NavbarScroll({
 
         .mobile-cta-button:hover {
             transform: translateY(-2px);
-            box-shadow: 0 15px 40px rgba(255, 107, 107, 0.4);
+            box-shadow: 0 15px 40px rgba(59, 130, 246, 0.4);
         }
 
         .mobile-login-button {

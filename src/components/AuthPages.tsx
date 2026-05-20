@@ -129,7 +129,7 @@ export function AuthPage({ type, onSwitchType }: { type: "login" | "signup"; onS
   return (
     <div className="min-h-screen w-full flex items-center justify-center relative px-4 pt-32 pb-24 overflow-hidden font-['Sora',sans-serif]">
       {/* Background Glow Orbs */}
-      <div className="absolute top-1/4 left-1/4 w-[500px] h-[500px] bg-rose-500/20 rounded-full blur-[120px] pointer-events-none -z-10 animate-pulse" />
+      <div className="absolute top-1/4 left-1/4 w-[500px] h-[500px] bg-indigo-500/20 rounded-full blur-[120px] pointer-events-none -z-10 animate-pulse" />
       <div className="absolute bottom-1/4 right-1/4 w-[600px] h-[600px] bg-blue-500/25 rounded-full blur-[140px] pointer-events-none -z-10" />
 
       {/* Background Floating Clouds */}
@@ -324,7 +324,7 @@ export function AuthPage({ type, onSwitchType }: { type: "login" | "signup"; onS
                   type="checkbox"
                   checked={rememberMe}
                   onChange={(e) => setRememberMe(e.target.checked)}
-                  className="w-4 h-4 rounded border-white/30 bg-white/10 text-[#ff6b6b] focus:ring-[#ff6b6b]/30 focus:ring-offset-0 cursor-pointer"
+                  className="w-4 h-4 rounded border-white/30 bg-white/10 text-[#3b82f6] focus:ring-[#3b82f6]/30 focus:ring-offset-0 cursor-pointer"
                 />
                 <span className="text-xs font-semibold text-white/90 group-hover:text-white transition-colors">
                   Remember my session
@@ -336,7 +336,7 @@ export function AuthPage({ type, onSwitchType }: { type: "login" | "signup"; onS
                   type="checkbox"
                   checked={agreeTerms}
                   onChange={(e) => setAgreeTerms(e.target.checked)}
-                  className="w-4 h-4 rounded border-white/30 bg-white/10 text-[#ff6b6b] focus:ring-[#ff6b6b]/30 focus:ring-offset-0 cursor-pointer"
+                  className="w-4 h-4 rounded border-white/30 bg-white/10 text-[#3b82f6] focus:ring-[#3b82f6]/30 focus:ring-offset-0 cursor-pointer"
                 />
                 <span className="text-xs font-semibold text-white/90 group-hover:text-white transition-colors leading-tight">
                   I agree to the <span className="text-white underline">Terms</span> & <span className="text-white underline">Privacy Policy</span>
@@ -351,7 +351,7 @@ export function AuthPage({ type, onSwitchType }: { type: "login" | "signup"; onS
             whileTap={{ scale: 0.98 }}
             type="submit"
             disabled={loading}
-            className="w-full mt-6 py-4 rounded-xl bg-gradient-to-r from-[#ff6b6b] to-[#ee5a52] text-white font-bold text-base shadow-[0_10px_30px_rgba(255,107,107,0.35)] hover:shadow-[0_15px_40px_rgba(255,107,107,0.5)] transition-all duration-200 flex items-center justify-center gap-2 cursor-pointer disabled:opacity-70 disabled:cursor-not-allowed"
+            className="w-full mt-6 py-4 rounded-xl bg-gradient-to-r from-[#3b82f6] to-[#6366f1] text-white font-bold text-base shadow-[0_10px_30px_rgba(59,130,246,0.35)] hover:shadow-[0_15px_40px_rgba(59,130,246,0.5)] transition-all duration-200 flex items-center justify-center gap-2 cursor-pointer disabled:opacity-70 disabled:cursor-not-allowed"
           >
             {loading ? (
               <div className="w-6 h-6 border-2 border-white border-t-transparent rounded-full animate-spin" />
